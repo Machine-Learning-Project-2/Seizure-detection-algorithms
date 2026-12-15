@@ -1,1 +1,23 @@
 # Seizure-detection-algorithms
+
+## Algorithm overview
+
+### Model 1
+Link to the GitHub repository: https://github.com/kartikeyahl/brain-inspired-computing
+
+Paper:
+Ahlawat, K. (2026). Efficient EEG Seizure Detection Using INT8 Quantization, Channel Pruning, and Spiking Neural Networks. arXiv preprint arXiv:2607.16296. 
+https://doi.org/10.48550/arXiv.2607.16296
+
+
+### Model 2
+Link to the GitHub repository: https://github.com/soinikghosh9/GenEEG
+
+Paper:
+Ghosh, S., Sharma, S., & Sharma, N. (2025). GenEEG: Improving epileptic EEG detection through patient-adaptive latent diffusion and continual learning. Computers in Biology and Medicine, 201, 111398. https://doi.org/10.1016/j.compbiomed.2025.111398
+
+### Model 3
+Link to the GitHub repository: https://github.com/Wednesque/Universal-EEG-Epilepsy-Detection-via-Evidential-Multi-View-De-Biasing
+
+Paper:
+Wen, Z., Xu, C., Zhao, W., Zhao, J., & Zhao, W. (2026, March). Universal EEG epilepsy detection via evidential multi-view de-biasing. In Proceedings of the AAAI Conference on Artificial Intelligence (Vol. 40, No. 32, pp. 26849-26857). https://doi.org/10.1609/aaai.v40i32.39896
