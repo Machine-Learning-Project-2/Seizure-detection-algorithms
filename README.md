@@ -28,3 +28,6 @@ Wen, Z., Xu, C., Zhao, W., Zhao, J., & Zhao, W. (2026, March). Universal EEG epi
 
 ### Evaluation of the algorithms
 The event-based metrics of the SzCORE-Framework have been used to evaluate the performance on the held-out private dataset: https://github.com/esl-epfl/szcore-evaluation
+
+### Replication of our work
+To replicate or check our work, find the information in the Replication.md. All needed files can be found here: 
